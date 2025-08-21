@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>League Asset Uploader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Submit Your Project Assets</h1>
+        <form id="asset-form">
+            <label for="tournament">Select Tournament:</label>
+            <select id="tournament" name="tournament" required>
+                <option value="">--Select--</option>
+                <option value="Summer 2025">Summer 2025</option>
+                <option value="Winter 2025">Winter 2025</option>
+            </select>
+
+            <label for="partner">Partnership Team Name:</label>
+            <input type="text" id="partner" name="partner" required>
+
+            <h2>Final Assets</h2>
+            <label for="final-asset-1">Final Logo:</label>
+            <input type="file" id="final-asset-1" name="final-asset-1" accept=".png, .jpg, .jpeg" required>
+            
+            <label for="final-asset-2">Final Banner:</label>
+            <input type="file" id="final-asset-2" name="final-asset-2" accept=".png, .jpg, .jpeg" required>
+
+            <h2>Working Files</h2>
+            <label for="working-file-1">Working Logo Files (.ai, .psd):</label>
+            <input type="file" id="working-file-1" name="working-file-1" accept=".ai, .psd" required>
+
+            <label for="working-file-2">Working Banner Files (.ai, .psd):</label>
+            <input type="file" id="working-file-2" name="working-file-2" accept=".ai, .psd" required>
+
+            <button type="submit">Submit Assets</button>
+        </form>
+        <div id="status-message"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
